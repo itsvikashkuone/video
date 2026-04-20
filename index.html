@@ -1,0 +1,257 @@
+[20-04-2026 10:33 PM] Uday Setty: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Verify — BATCH KE ADDA BY UDAY SETTY</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #fffbe7 0%, #ffe082 60%, #ffd700 100%);
+            min-height: 100vh;
+        }
+        .header {
+            background: linear-gradient(90deg, #1a237e 60%, #ffd700 100%);
+            color: white;
+            padding: 1.2rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+            box-shadow: 0 4px 24px rgba(255,215,0,0.18);
+        }
+        .brand-title {
+            font-size: 1.6em;
+            font-weight: 900;
+            letter-spacing: 1px;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            text-shadow: 0px 2px 4px rgba(0,0,0,0.3);
+        }
+        .logo-img {
+            height: 55px;
+            width: 55px;
+            border-radius: 50%;
+            border: 3px solid #ffd700;
+            box-shadow: 0 2px 8px #ffd700a0;
+            background: #fff;
+        }
+        .tg-logo {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: #229ED9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 8px #229ED9a0;
+            transition: transform 0.2s;
+            text-decoration: none;
+        }
+        .tg-logo:hover { transform: scale(1.1); }
+        .tg-logo img { width: 26px; height: 26px; }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: linear-gradient(135deg, #1a237e, #3949ab);
+            color: #ffd700;
+            border: none;
+            border-radius: 20px;
+            padding: 8px 20px;
+            font-size: 0.95em;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            margin: 28px 0 0 20px;
+            box-shadow: 0 3px 10px rgba(26,35,126,0.25);
+            transition: all 0.2s;
+        }
+        .back-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(26,35,126,0.3); }
+        .back-btn .material-icons { font-size: 20px; }
+
+        .content {
+            max-width: 860px;
+            margin: 24px auto 40px auto;
+            padding: 0 18px;
+        }
+        .video-card {
+            background: #fffde7;
+            border-radius: 22px;
+            border: 2.5px solid #ffd700;
+            box-shadow: 0 6px 32px #ffd70055;
+            overflow: hidden;
+        }
+        .video-card-header {
+            background: #1a237e;
+            color: #ffd700;
+            padding: 16px 24px;
+            font-size: 1.2em;
+            font-weight: 900;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .video-card-header .material-icons { font-size: 26px; color: #ffd700; }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            background: #000;
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .video-info {
+            padding: 20px 24px 24px;
+            border-top: 2px solid #ffd700;
+        }
+        .video-title {
+            color: #1a237e;
+            font-size: 1.15em;
+            font-weight: 900;
+            margin-bottom: 8px;
+        }
+        .video-desc {
+            color: #555;
+            font-size: 0.95em;
+            line-height: 1.6;
+[20-04-2026 10:33 PM] Uday Setty: }
+        .divider { border: none; border-top: 1.5px solid #ffe082; margin: 18px 0; }
+
+        .steps-title {
+            color: #1a237e;
+            font-weight: 900;
+            font-size: 1em;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .steps-title .material-icons { font-size: 20px; color: #ffd700; }
+        .steps {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .steps li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-size: 0.95em;
+            color: #333;
+        }
+        .step-num {
+            background: #1a237e;
+            color: #ffd700;
+            font-weight: 900;
+            font-size: 0.85em;
+            min-width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+        .tg-join-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: linear-gradient(90deg, #1a237e, #3949ab);
+            color: #ffd700;
+            border: none;
+            border-radius: 14px;
+            padding: 14px;
+            font-size: 1em;
+            font-weight: 900;
+            cursor: pointer;
+            text-decoration: none;
+            margin-top: 20px;
+            width: 100%;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 16px rgba(26,35,126,0.25);
+            transition: all 0.2s;
+        }
+        .tg-join-btn:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(26,35,126,0.3); }
+        .tg-join-btn img { width: 24px; height: 24px; }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <span class="brand-title">
+        <img src="https://i.postimg.cc/HLCtjnQZ/IMG-20260123-100630-108.jpg" class="logo-img" alt="Logo">
+        𝐁𝐀𝐓𝐂𝐇 𝐊𝐄 𝐀𝐃𝐃𝐀 𝐁𝐘 UDAY SETTY
+    </span>
+    <a class="tg-logo" href="https://t.me/upscclasses24" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" alt="TG">
+    </a>
+</div>
+
+<a href="/" class="back-btn">
+    <span class="material-icons">arrow_back</span>
+    Back to Home
+</a>
+
+<div class="content">
+    <div class="video-card">
+        <div class="video-card-header">
+            <span class="material-icons">verified_user</span>
+            How to Verify — Tutorial
+        </div>
+
+        <div class="video-wrapper">
+            <!-- ✅ APNA YOUTUBE VIDEO ID YAHAN DAALO -->
+            <iframe
+                src="https://youtube.com/embed/wj4WGetum5g?si=b-lh-Z4xJZsxWRD5"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <div class="video-info">
+            <div class="video-title">How to Verify Your Batch</div>
+            <div class="video-desc">
+                Is video mein aapko bataya gaya hai ki apna batch kaise verify karein, step by step. Poora video zaroor dekhein.
+            </div>
+
+            <hr class="divider">
+
+            <div class="steps-title">
+                <span class="material-icons">format_list_numbered</span>
+                Steps to Follow:
+            </div>
+            <ul class="steps">
+                <li><span class="step-num">1</span> Upar diya gaya video poora dekhein</li>
+                <li><span class="step-num">2</span> Apna batch select karein aur verification process follow karein</li>
+                <li><span class="step-num">3</span> Koi bhi problem ho toh Telegram pe contact karein</li>
+                <li><span class="step-num">4</span> Channel join karein — important updates milti rahein</li>
+            </ul>
+
+            <a href="https://t.me/upscclasses24" target="_blank" class="tg-join-btn">
+                <img src="http
+[20-04-2026 10:33 PM] Uday Setty: s://cdn-icons-png.flaticon.com/512/2111/2111646.png" alt="TG">
+                Join Telegram Channel
+            </a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
